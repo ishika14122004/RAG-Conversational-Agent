@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langchain-pinecone
+langchain-ollama
+langchain-text-splitters
+ollama
+pinecone-client
+pinecone-plugin-interface
+python-dotenv
+chromadb
+tiktoken
+pypdf
+flask
+sentence-transformers
