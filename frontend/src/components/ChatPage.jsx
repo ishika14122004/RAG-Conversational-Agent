@@ -92,7 +92,7 @@ export default function ChatPage() {
           }}
         />
         <div className="ml-4">
-          <h1 className="text-3xl font-bold text-yellow-100">Krishna's Wisdom</h1>
+          <h1 className="text-3xl font-bold text-yellow-100">RAG Conversational Agent</h1>
           <p className="text-blue-200 text-sm">Divine guidance for your journey</p>
         </div>
       </header>
